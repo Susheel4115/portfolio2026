@@ -9,8 +9,8 @@ module.exports = {
     extend: {
       rotate: { 360: "360deg", 5: "5deg", 2: "2deg" },
       fontFamily: {
-        mono: ['"JetBrains Mono"', "monospace"],
-        sans: ['"Inter"', "system-ui", "sans-serif"],
+        mono: ["var(--font-jetbrains-mono)", "monospace"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
       animation: {
         "glow-pulse": "glow-pulse 3s ease-in-out infinite",
